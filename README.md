@@ -8,7 +8,7 @@ It provides tools for computing phase diagrams, identifying energy-minimizing co
 
 ![Phase diagram](docs/figures/phase-diagram.png)
 
-*Phase diagram on an *$8\times8$* square torus for* $p=3$*.*
+*Phase diagram on an* $8\times 8$ *square torus for* $p=3$*.*
 
 ## The model
 
