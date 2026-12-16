@@ -14,14 +14,12 @@ It provides tools for computing phase diagrams, identifying energy-minimizing co
 
 We consider an Ising model on a finite rectangular torus, with periodic boundary conditions and Hamiltonian
 
-$$
-\mathcal H(\sigma)
-=
+```math
+\mathcal H(\sigma) =
 -J\sum_{\langle x,y\rangle}\sigma_x\sigma_y
-+
-\frac12\sum_x\sum_{y\in\mathbb Z^2\setminus\{x\}}
++ \frac12\sum_x\sum_{y\in\mathbb Z^2\setminus\{x\}}
 \frac{\sigma_x\sigma_y}{|x-y|^p},
-$$
+```
 
 where the spin configuration is periodically extended to the infinite lattice.
 
@@ -77,10 +75,10 @@ python -m simulising diagram 8 8 --p 3 --j 0 6 --show
 
 The resulting sequence of minimizing configurations is
 
-$$
+```math
 (1,1)\to(1,2)\to(1,4)\to(1,8)
 \to(2,8)\to(4,8)\to(8,8).
-$$
+```
 
 To resolve particularly narrow stability intervals, enable the optional Bessel refinement.
 
@@ -100,11 +98,11 @@ This command compares the minimum energy of checkerboards with both nominal widt
 
 For this example, the minimum energy gap per site satisfies
 
-$$
+```math
 0.02251339638
 \leq D
 \leq0.02251339639.
-$$
+```
 
 Its strict positivity excludes all such checkerboards from the minimizing configurations throughout the specified interval.
 
